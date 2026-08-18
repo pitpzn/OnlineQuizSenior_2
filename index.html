@@ -206,7 +206,7 @@
     /* ───────────────────────────────────────────
        VIDÉO
     ─────────────────────────────────────────── */
-    /*
+    
     
     #zone-video {
       display: none;
@@ -227,7 +227,7 @@
       max-height: 320px;
     }
 
-    */
+    
 
     /* ───────────────────────────────────────────
        BOUTONS ACTION
@@ -402,12 +402,12 @@
 
       <div id="zone-explication"></div>
       
-<!--       <div id="zone-video">
+      <div id="zone-video">
         <p>📹 Regardez cette courte vidéo avant de continuer :</p>
         <video id="lecteur-video" controls>
           Votre navigateur ne supporte pas la lecture vidéo.
         </video>
-      </div> -->
+      </div>
       
 
       <div style="margin-top: 10px;">
@@ -1177,9 +1177,9 @@
     zoneExp.textContent = '';
     zoneExp.className = '';
 
-    /* const zoneVideo = document.getElementById('zone-video');
+    const zoneVideo = document.getElementById('zone-video');
     zoneVideo.style.display = 'none';
-    document.getElementById('lecteur-video').src = ''; */
+    document.getElementById('lecteur-video').src = '';
 
     // Boutons
     const btnVal = document.getElementById('btn-valider');
@@ -1257,11 +1257,11 @@
     }
 
     // Vidéo
-    /* if (q.video_explication && q.video_explication !== "") {
+    if (q.video_explication && q.video_explication !== "") {
       const zoneVideo = document.getElementById('zone-video');
       document.getElementById('lecteur-video').src = q.video_explication;
       zoneVideo.style.display = 'block';
-    } */
+    }
 
     // Cacher bouton valider
     document.getElementById('btn-valider').style.display = 'none';
